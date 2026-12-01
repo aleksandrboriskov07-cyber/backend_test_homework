@@ -2,4 +2,13 @@
 *.log
 
 # Но оставляем главный лог-файл
-!main.log 
+!main.log
+
+touch# Игнорировать файл README.md.
+README.md
+
+# Игнорировать файл side.txt в директории build.
+build/side.txt
+
+# Игнорировать все файлы с расширением .doc
+*.doc 
